@@ -4,3 +4,4 @@ my_footage/
 __pycache__/
 shorts/stories/*/work/
 output/*.mp4
+shorts/models/

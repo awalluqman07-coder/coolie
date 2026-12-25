@@ -4,3 +4,4 @@ numpy
 scipy
 soundfile
 pillow
+kokoro-onnx

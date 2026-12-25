@@ -52,9 +52,22 @@ def env_key(name):
         for l in p.read_text().splitlines():
             if l.startswith(name + '='): return l.split('=', 1)[1].strip().strip('"\'')
 
+def kokoro(st, out):
+    """Kokoro-82M (Apache 2.0), runs offline. Reads line by line with a short pause between lines."""
+    from kokoro_onnx import Kokoro
+    m = ROOT / 'shorts' / 'models'
+    if not (m / 'kokoro-v1.0.onnx').exists(): sys.exit('STOP: Kokoro model files missing, see shorts/README.md')
+    k = Kokoro(str(m / 'kokoro-v1.0.onnx'), str(m / 'voices-v1.0.bin')); v = st.j['voice'].split(':', 1)[1]; o = []
+    for l in st.j['lines']:
+        a, sr = k.create(re.sub(r'\{([^|}]*)\|[^}]*\}', r'\1', l), voice=v, speed=st.j.get('speed', 1.0), lang='en-gb' if v[0] == 'b' else 'en-us')
+        i = np.where(np.abs(a) > .01)[0]; o += [a[max(0, i[0] - 600):i[-1] + 1800], np.zeros(int(sr * st.j.get('gap', .3)), a.dtype)]
+    sf.write(out, np.concatenate(o[:-1]), sr)
+
 def voice(st):
     mp3, key = st.work / 'voice.mp3', env_key('ELEVENLABS_API_KEY')
-    if key:
+    if st.j.get('voice', '').startswith('kokoro:'):
+        mp3 = st.work / 'voice_raw.wav'; kokoro(st, mp3)
+    elif key:
         import urllib.request
         vid = st.j.get('elevenlabs_voice', 'pNInz6obpgDQGcFmaJgB')
         r = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{vid}',

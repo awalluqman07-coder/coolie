@@ -1,6 +1,7 @@
 {
- "voice": "en-US-ChristopherNeural",
- "rate": "+18%",
+ "voice": "kokoro:bm_george",
+ "speed": 1.12,
+ "gap": 0.3,
  "lines": [
   "He's unconscious, spinning toward the New Mexico desert, with a parachute tangled around his neck.",
   "It's November {nineteen fifty-nine|1959}. Air Force captain Joe Kittinger has just jumped from a balloon more than {fourteen|14} miles up.",
