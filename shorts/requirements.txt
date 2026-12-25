@@ -1,0 +1,6 @@
+edge-tts
+faster-whisper
+numpy
+scipy
+soundfile
+pillow

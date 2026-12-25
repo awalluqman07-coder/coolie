@@ -1,0 +1,244 @@
+{
+ "voice": "en-US-ChristopherNeural",
+ "rate": "+18%",
+ "lines": [
+  "He's unconscious, spinning toward the New Mexico desert, with a parachute tangled around his neck.",
+  "It's November {nineteen fifty-nine|1959}. Air Force captain Joe Kittinger has just jumped from a balloon more than {fourteen|14} miles up.",
+  "His job? Help pilots survive bailing out that high.",
+  "But his small stabilizing chute opens too early. It catches his neck. He spins at {a hundred and twenty|120} revolutions a minute, and blacks out.",
+  "Then, around {ten thousand|10,000} feet, a parachute opens automatically. It saves his life.",
+  "{Twenty-five|25} days later, he jumps again.",
+  "And in August {nineteen sixty|1960}, he goes even higher. On the way up, his right glove fails. His hand swells to twice its size.",
+  "He jumps anyway. From {a hundred and two thousand, eight hundred|102,800} feet.",
+  "The highest parachute jump in history, for {fifty-two|52} years.",
+  "And nine months before he made it..."
+ ],
+ "shots": [
+  {
+   "at": "He's",
+   "src": "kittinger_01_jump_away.mp4",
+   "label": "Project Excelsior film, 1959-60",
+   "x": 0
+  },
+  {
+   "at": "spinning toward",
+   "src": "kittinger_02_dummy_over_desert.mp4",
+   "label": "Test dummy, Project Excelsior",
+   "x": 0.5
+  },
+  {
+   "at": "with a parachute",
+   "src": "kittinger_03_dummy_chute_drag.mp4",
+   "label": "Test dummy, Project Excelsior",
+   "x": 0.75
+  },
+  {
+   "at": "It's November",
+   "src": "kittinger_04_gondola_flight_log.mp4",
+   "label": "Real flight log on the gondola",
+   "mode": "blur",
+   "crop": [
+    150,
+    80,
+    330,
+    260
+   ],
+   "zoom": [
+    1,
+    1.1
+   ]
+  },
+  {
+   "at": "Air Force captain",
+   "src": "kittinger_05_helmet_closeup.mp4",
+   "label": "Project Excelsior film, 1959-60",
+   "x": 0.72
+  },
+  {
+   "at": "just jumped",
+   "src": "kittinger_06_gondola_liftoff.mp4",
+   "label": "Project Excelsior film, 1959-60",
+   "x": 0.45
+  },
+  {
+   "at": "more than",
+   "src": "kittinger_07_balloon_high.mp4",
+   "label": "Project Excelsior film, 1959-60",
+   "x": 0.56
+  },
+  {
+   "at": "His job",
+   "src": "kittinger_08_suit_check.mp4",
+   "label": "Project Excelsior film, 1959-60",
+   "x": 0.75
+  },
+  {
+   "at": "Help pilots",
+   "src": "kittinger_09_c130_jumper.mp4",
+   "label": "Air Force test jump",
+   "mode": "blur",
+   "crop": [
+    60,
+    0,
+    520,
+    440
+   ]
+  },
+  {
+   "at": "But his",
+   "src": "kittinger_10_dummy_chute_a.mp4",
+   "label": "Test dummy, Project Excelsior",
+   "x": 0.8
+  },
+  {
+   "at": "opens too",
+   "src": "kittinger_11_dummy_chute_b.mp4",
+   "label": "Test dummy, Project Excelsior",
+   "x": 0.85
+  },
+  {
+   "at": "It catches",
+   "src": "kittinger_12_dummy_chute_c.mp4",
+   "label": "Test dummy, Project Excelsior",
+   "x": 0.7
+  },
+  {
+   "at": "He spins",
+   "src": "kittinger_13_dummy_horizon_a.mp4",
+   "label": "Test dummy, Project Excelsior",
+   "x": 0.5
+  },
+  {
+   "at": "revolutions",
+   "src": "kittinger_14_horizon_spin.mp4",
+   "label": "Project Excelsior film, 1959-60",
+   "x": 0.5
+  },
+  {
+   "at": "blacks out",
+   "src": "kittinger_15_dummy_dark.mp4",
+   "label": "Test dummy, Project Excelsior",
+   "x": 0.15
+  },
+  {
+   "at": "Then",
+   "src": "kittinger_16_falling_clouds.mp4",
+   "label": "Air Force test jump",
+   "x": 0.3,
+   "filter": "eq=gamma=1.35"
+  },
+  {
+   "at": "a parachute opens",
+   "src": "kittinger_17_main_chute_opens.mp4",
+   "label": "Kittinger, August 1960",
+   "x": 0.55
+  },
+  {
+   "at": "It saves",
+   "src": "kittinger_18_chute_descent.mp4",
+   "label": "Kittinger, August 1960",
+   "x": 0.6
+  },
+  {
+   "at": "Twenty-five days",
+   "src": "kittinger_19_gondola_flight_log_2.mp4",
+   "label": "Real flight log on the gondola",
+   "mode": "blur",
+   "crop": [
+    180,
+    130,
+    280,
+    130
+   ],
+   "zoom": [
+    1,
+    1.08
+   ]
+  },
+  {
+   "at": "he jumps again",
+   "src": "kittinger_20_landing_1959.mp4",
+   "label": "Project Excelsior film, 1959-60",
+   "x": 0.45
+  },
+  {
+   "at": "And in August",
+   "src": "kittinger_21_balloon_inflation.mp4",
+   "label": "Kittinger, August 1960",
+   "x": 0.35
+  },
+  {
+   "at": "he goes even",
+   "src": "kittinger_22_balloon_clouds.mp4",
+   "label": "Kittinger, August 1960",
+   "x": 0.55
+  },
+  {
+   "at": "On the way",
+   "src": "kittinger_23_balloon_black_sky.mp4",
+   "label": "Project Excelsior film, 1959-60",
+   "x": 0.5,
+   "zoom": [
+    1.2,
+    1.35
+   ]
+  },
+  {
+   "at": "his right glove",
+   "src": "kittinger_24_suited_in_gondola.mp4",
+   "label": "Kittinger, August 1960",
+   "x": 0.5
+  },
+  {
+   "at": "His hand",
+   "src": "kittinger_25_after_landing.mp4",
+   "label": "After landing, August 1960",
+   "mode": "blur"
+  },
+  {
+   "at": "He jumps anyway",
+   "src": "kittinger_26_exit_1960.mp4",
+   "label": "Kittinger, August 1960",
+   "x": 0.75
+  },
+  {
+   "at": "From",
+   "src": "kittinger_27_edge_of_space.mp4",
+   "label": "Project Excelsior film, 1959-60",
+   "x": 0.55
+  },
+  {
+   "at": "The highest",
+   "src": "kittinger_28_highest_step_plaque.mp4",
+   "label": "Real plaque on the gondola",
+   "mode": "blur",
+   "crop": [
+    100,
+    130,
+    460,
+    260
+   ],
+   "zoom": [
+    1,
+    1.08
+   ]
+  },
+  {
+   "at": "for fifty-two",
+   "src": "kittinger_29_kittinger_portrait.mp4",
+   "label": "After landing, August 1960",
+   "x": 0.6
+  },
+  {
+   "at": "And nine",
+   "src": "kittinger_30_falling_away.mp4",
+   "label": "Air Force test jump",
+   "x": 0.2,
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "filter": "eq=gamma=1.4"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+footage/
+my_footage/
+.env
+__pycache__/
+shorts/stories/*/work/
+output/*.mp4
